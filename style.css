@@ -1,0 +1,46 @@
+/* Body ka background aur text style */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header / Titles style */
+h1, h2 {
+    color: #333;
+}
+
+/* Links style */
+a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Button style */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Input fields style */
+input, textarea {
+    width: 250px;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Textarea style */
+textarea {
+    height: 100px;
+    resize: none;
+}
